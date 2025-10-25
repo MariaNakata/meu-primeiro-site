@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Desenvolvedora Front-end, Maria Nakata</title>
+    <meta charset="UTF-8"> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="description" content="Página sobre Maria Nakata, Desenvolvedora Front-end e Engenheira da Computação">
+</head>
+
+<body>
+
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Inicio</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projeto" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contato" class="menu-link">Contato</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+       
+            <img src="marianakata.jpg" alt="Foto de Maria Nakata" class="foto-perfil">
+            <h1>Maria Nakata</h1>
+            <p class="cabecalho-sub-titulo"> Desenvolvedora Front-end</p>
+           
+    </main>
+    
+    <section id="sobre" class="sobre">
+        <h2 id="sobre-titulo">Sobre mim</h2>
+
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">Maria Luiza é engenheira de computação, apaixonada por tecnologia desde criança e 
+                especializada em desenvolvimento front-end e sistemas. Domina linguagens como Flutter, Python, Java, C e JavaScript, além de possuir experiência com Firebase e API Gemini.
+                É criadora de uma plataforma de aprendizado de idiomas com inteligência artificial, que combina vídeos, 
+                áudios e exercícios interativos, unindo inovação, acessibilidade e educação tecnológica.</p>
+            </p>
+        </div>
+    </section>
+
+    <section id="projeto" class="projeto">
+
+        <h2 id="projeto-titulo">Meus Projetos</h2>
+        
+
+        <div class="projeto-caixa">
+
+            <div class="projeto-imagem">
+                <img src="tcc_img.png" alt="Imagem representando projetos">
+
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projeto">Plataforma de idiomas - TCC </h3>
+                    <p class="paragrafo-projeto">A plataforma de idiomas desenvolvida é um ambiente de aprendizado interativo que utiliza IA para personalizar o ensino. 
+                        Criada com Flutter, Firebase e Gemini, ela oferece vídeos, áudios e exercícios dinâmicos com correção automática e acompanhamento de progresso, 
+                        tornando o estudo de idiomas mais acessível, moderno e eficiente.</p>
+                </div>
+               
+            </div>
+    
+            <!--       
+            <div class="projeto-imagem">
+                <img src="" alt="imagem2 representando projetos">
+
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projeto">Site</h3>
+                    <p class="paragrafo-projeto">Site</p>
+
+                </div>
+          
+            </div> -->
+            
+            <div class="projeto-imagem">
+                <img src="tcc_img3.jpg" alt="imagem 3 representando projetos">
+
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projeto">Yolo Project </h3>
+                    <p class="paragrafo-projeto">Um modelo de detecção de objetos em tempo real.
+                        Ele analisa uma imagem ou vídeo apenas uma vez, dividindo-a em regiões e identificando simultaneamente os objetos presentes e suas posições.</p>
+                </div>
+               
+            </div>
+
+        </div>
+
+    </section>
+            
+    <section  id="contato" class="contato">
+         <h2 class="contato-titulo"> Entre em Contato</h2>
+
+         <form class="formulario-contato" id="formulario" onsubmit="enviarWhatsApp(event)">
+             
+            <div class="campo-formulario">
+               <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+
+
+            <div class="campo-formulario">
+                    <textarea  class="campo-form"  placeholder="Digite sua mensagem" rows="6" id="mensagem"></textarea>
+            </div>
+            <div>
+                <button type="submit" class="botao-enviar">Enviar WhatsApp</button>
+            </form>
+
+    </section>
+
+    <section class="redes-sociais">
+        <div>
+            <h3>Você pode me encontrar nas redes sociais:</h3>
+
+            <ul class="redes-sociais-icons">
+            <li>
+                <a href="https://www.instagram.com/nakata_maria" target="_blank">
+                <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/MariaNakata" target="_blank">
+                <i class="fa-brands fa-github"></i> GitHub
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/maria-barrionovo" target="_blank">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+            </li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <script>    
+
+    function enviarWhatsApp(event) {
+        event.preventDefault();
+
+        const nome = document.getElementById('nome').value;
+        const mensagem = document.getElementById('mensagem').value;
+        const telefone = '5512345678900'; 
+
+        const texto = `Olá, meu nome é ${nome}. ${mensagem}`
+        const msgFormatada = encodeURIComponent(texto)
+
+        const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+
+        console.log(url);
+
+        window.open(url, '_blank');
+        }
+    </script>
+</body>
+
+<footer>
+    <p>&copy; 2025 Maria Nakata. Todos os direitos reservados.</p>
+</footer>
+
+</html>
